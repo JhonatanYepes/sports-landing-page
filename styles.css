@@ -1,0 +1,387 @@
+/* Configuración general de toda la página */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Desplazamiento suave al utilizar los enlaces del menú */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Estilos generales del cuerpo */
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Estilos del encabezado */
+header {
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Contenedor de navegación */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Logo de SPORTS */
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #111;
+}
+
+/* Lista de enlaces */
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+/* Enlaces del menú */
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+/* Efecto al pasar el mouse por los enlaces */
+.nav-links a:hover {
+    color: #007bff;
+}
+
+/* Estilos generales de los botones */
+.btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* Efecto hover de los botones */
+.btn:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+/* Sección principal de inicio */
+#home {
+    min-height: 100vh;
+
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.55)),
+        url("Fondo.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #fff;
+
+    padding: 2rem;
+}
+
+/* Título principal */
+#home h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+/* Texto principal */
+#home p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Sección de uniformes */
+#about {
+    padding: 4rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Título de uniformes */
+#about h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Descripción de uniformes */
+.about-description {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: rgb(100, 100, 100);
+}
+
+/* Grid de productos utilizando display grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+/* Tarjeta de cada uniforme */
+.about-item {
+    position: relative;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    padding-bottom: 1rem;
+    transition: 0.3s;
+}
+
+/* Efecto al pasar el mouse por una tarjeta */
+.about-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Título de cada producto */
+.about-item h3 {
+    padding: 1rem;
+    color: #333;
+}
+
+/* Imágenes de los uniformes */
+.about-item img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+/* Precio de los uniformes */
+.precio {
+    color: #007bff;
+    font-size: 1.3rem;
+    font-weight: bold;
+    padding: 1rem 1rem 0.5rem;
+}
+
+/* Descripción de cada uniforme */
+.descripcion {
+    padding: 0.5rem 1rem;
+    color: #666;
+}
+
+/* Botones de las tarjetas */
+.about-item .btn {
+    background-color: #111;
+    margin-top: 1rem;
+}
+
+/* Efecto hover de los botones de las tarjetas */
+.about-item .btn:hover {
+    background-color: #007bff;
+}
+
+/* Contenedor de la tabla */
+.tabla-container {
+    margin-top: 4rem;
+    overflow-x: auto;
+}
+
+/* Título de la tabla */
+.tabla-container h3 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* Tabla de precios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #fff;
+}
+
+/* Celdas y encabezados de la tabla */
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 1rem;
+    text-align: center;
+}
+
+/* Encabezados de la tabla */
+th {
+    background-color: #007bff;
+    color: #fff;
+}
+
+/* Filas de la tabla */
+tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Sección aside */
+aside {
+    background-color: rgb(240, 240, 240);
+    padding: 3rem 2rem;
+    margin: 2rem auto;
+    max-width: 1200px;
+    border-left: 5px solid #007bff;
+}
+
+/* Título del aside */
+aside h2 {
+    margin-bottom: 1rem;
+}
+
+/* Lista del aside */
+aside ul {
+    margin-top: 1rem;
+    padding-left: 2rem;
+}
+
+/* Sección de contacto */
+#contact {
+    background-color: #f5f5f5;
+    padding: 4rem 2rem;
+}
+
+/* Título de contacto */
+#contact h2 {
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+/* Descripción de contacto */
+.contact-description {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+/* Formulario */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* Campos del formulario */
+input,
+textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+/* Efecto cuando se selecciona un campo */
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+/* Área del mensaje */
+textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+/* Botón de envío */
+form .btn {
+    background-color: #111;
+}
+
+/* Efecto hover del botón de envío */
+form .btn:hover {
+    background-color: #007bff;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1rem;
+}
+
+/* Adaptación para tablets y celulares */
+@media screen and (max-width: 768px) {
+
+    /* Cambia los productos a una columna */
+    .about-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Reduce el tamaño del título principal */
+    #home h1 {
+        font-size: 2rem;
+    }
+
+    /* Ajusta el tamaño de las imágenes */
+    .about-item img {
+        height: 400px;
+    }
+}
+
+/* Adaptación para celulares pequeños */
+@media screen and (max-width: 430px) {
+
+    /* Cambia la navegación a columna */
+    nav {
+        flex-direction: column;
+        padding: 1rem;
+    }
+
+    /* Organiza los enlaces verticalmente */
+    .nav-links {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 1rem;
+        gap: 1rem;
+    }
+
+    /* Reduce el título */
+    #home h1 {
+        font-size: 1.8rem;
+    }
+
+    /* Reduce el texto */
+    #home p {
+        font-size: 1rem;
+    }
+
+    /* Ajusta los espacios */
+    #about,
+    #contact {
+        padding: 3rem 1rem;
+    }
+
+    /* Ajusta las imágenes */
+    .about-item img {
+        height: 350px;
+    }
+}
